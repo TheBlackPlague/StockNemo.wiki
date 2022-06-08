@@ -1,6 +1,6 @@
-StockNemo, having one of the fastest engine PERFT that utilizes both multithreading and transposition tables, serves as an excellent high-depth PERFT calculator. Thus, for all of the PERFT enthusiasts who love the algorithm and find it fun to generate numbers, StockNemo aims to provide calculated PERFT values (with divide output) for all positions on the chess programming wiki. Except, it also provides values and relevant divide output for some depths that are not on the chess programming wiki.
+StockNemo being one of the fastest engine PERFT, provides PERFT results (including divide results) for all CPW (chess programming wiki) positions. Some are provided at a higher depth than the ones listed on CPW.
 
-For readability and ease of use purposes, the divide output from StockNemo has been edited and formatted in alphabetical order. The data, including the values and time, as well as the transposition table hits, are all accurate and kept as-is.
+For readability and ease of use purposes, the divide output from StockNemo has been edited and formatted in alphabetical order. The data, including the values and time taken for computing, as well as the transposition table hits, are all accurate and kept as-is.
 
 ### Start Position
 
