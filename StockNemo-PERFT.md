@@ -2,7 +2,9 @@ StockNemo, having one of the fastest engine PERFT that utilizes both multithread
 
 For readability and ease of use purposes, the divide output from StockNemo has been edited and formatted in alphabetical order. The data, including the values and time, as well as the transposition table hits, are all accurate and kept as-is.
 
-### Start Position:
+### Start Position
+FEN: `rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq -`
+
 <details>
 <summary>Depth 1</summary>
 
