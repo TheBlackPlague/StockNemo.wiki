@@ -1,1 +1,4 @@
-Welcome to the StockNemo wiki!
+# StockNemo Wiki
+
+### Contents:
+* [StockNemo PERFT Results](https://github.com/TheBlackPlague/StockNemo/wiki/StockNemo-PERFT)
