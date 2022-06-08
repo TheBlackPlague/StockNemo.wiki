@@ -759,8 +759,8 @@ Searched 15,493,942,570,579 nodes (1570089 ms). TT: 836105107 hits.
 
 </details>
 
-### Position 4
-FEN: `r2q1rk1/pP1p2pp/Q4n2/bbp1p3/Np6/1B3NBn/pPPP1PPP/R3K2R b KQ -`
+### Position 3 (En-Passant Pin)
+FEN: `8/2p5/3p4/KP5r/1R3p1k/8/4P1P1/8 w - -`
 
 <details>
 <summary>Depth 1</summary>
@@ -768,13 +768,21 @@ FEN: `r2q1rk1/pP1p2pp/Q4n2/bbp1p3/Np6/1B3NBn/pPPP1PPP/R3K2R b KQ -`
 ```cs
 perft 1
 Running PERFT @ depth 1:
-b5c4: 1
-c5c4: 1
-d7d5: 1
-f6d5: 1
-f8f7: 1
-g8h8: 1
-Searched 6 nodes (0 ms). TT: 0 hits.
+a5a4: 1
+a5a6: 1
+b4a4: 1
+b4b1: 1
+b4b2: 1
+b4b3: 1
+b4c4: 1
+b4d4: 1
+b4e4: 1
+b4f4: 1
+e2e3: 1
+e2e4: 1
+g2g3: 1
+g2g4: 1
+Searched 14 nodes (0 ms). TT: 0 hits.
 ```
 
 </details>
@@ -785,13 +793,21 @@ Searched 6 nodes (0 ms). TT: 0 hits.
 ```cs
 perft 2
 Running PERFT @ depth 2:
-b5c4: 42
-c5c4: 43
-d7d5: 43
-f6d5: 45
-f8f7: 45
-g8h8: 46
-Searched 264 nodes (0 ms). TT: 0 hits.
+a5a4: 15
+a5a6: 15
+b4a4: 15
+b4b1: 16
+b4b2: 16
+b4b3: 15
+b4c4: 15
+b4d4: 15
+b4e4: 15
+b4f4: 2
+e2e3: 15
+e2e4: 16
+g2g3: 4
+g2g4: 17
+Searched 191 nodes (0 ms). TT: 0 hits.
 ```
 
 </details>
@@ -802,13 +818,21 @@ Searched 264 nodes (0 ms). TT: 0 hits.
 ```cs
 perft 3
 Running PERFT @ depth 3:
-b5c4: 1352
-c5c4: 1409
-d7d5: 1643
-f6d5: 1687
-f8f7: 1623
-g8h8: 1753
-Searched 9,467 nodes (0 ms). TT: 0 hits.
+a5a4: 224
+a5a6: 240
+b4a4: 202
+b4b1: 265
+b4b2: 205
+b4b3: 248
+b4c4: 254
+b4d4: 243
+b4e4: 228
+b4f4: 41
+e2e3: 205
+e2e4: 177
+g2g3: 54
+g2g4: 226
+Searched 2,812 nodes (0 ms). TT: 0 hits.
 ```
 
 </details>
@@ -819,13 +843,21 @@ Searched 9,467 nodes (0 ms). TT: 0 hits.
 ```cs
 perft 4
 Running PERFT @ depth 4:
-b5c4: 58167
-c5c4: 60769
-d7d5: 72051
-f6d5: 75736
-f8f7: 73972
-g8h8: 81638
-Searched 422,333 nodes (14 ms). TT: 416 hits.
+a5a4: 3394
+a5a6: 3653
+b4a4: 3019
+b4b1: 4199
+b4b2: 3328
+b4b3: 3658
+b4c4: 3797
+b4d4: 3622
+b4e4: 3391
+b4f4: 606
+e2e3: 3107
+e2e4: 2748
+g2g3: 1014
+g2g4: 3702
+Searched 43,238 nodes (3 ms). TT: 798 hits.
 ```
 
 </details>
@@ -836,13 +868,21 @@ Searched 422,333 nodes (14 ms). TT: 416 hits.
 ```cs
 perft 5
 Running PERFT @ depth 5:
-b5c4: 2027632
-c5c4: 2145218
-d7d5: 2816009
-f6d5: 2928923
-f8f7: 2703427
-g8h8: 3212083
-Searched 15,833,292 nodes (83 ms). TT: 149305 hits.
+a5a4: 52943
+a5a6: 59028
+b4a4: 45591
+b4b1: 69665
+b4b2: 48498
+b4b3: 59719
+b4c4: 63781
+b4d4: 59574
+b4e4: 54192
+b4f4: 10776
+e2e3: 45326
+e2e4: 36889
+g2g3: 14747
+g2g4: 53895
+Searched 674,624 nodes (14 ms). TT: 14116 hits.
 ```
 
 </details>
@@ -853,13 +893,21 @@ Searched 15,833,292 nodes (83 ms). TT: 149305 hits.
 ```cs
 perft 6
 Running PERFT @ depth 6:
-b5c4: 87982929
-c5c4: 92059728
-d7d5: 123996994
-f6d5: 129574468
-f8f7: 123075411
-g8h8: 149330377
-Searched 706,019,907 nodes (669 ms). TT: 4070658 hits.
+a5a4: 868162
+a5a6: 968724
+b4a4: 745667
+b4b1: 1160678
+b4b2: 818501
+b4b3: 941129
+b4c4: 1027199
+b4d4: 957108
+b4e4: 860971
+b4f4: 174919
+e2e3: 745505
+e2e4: 597519
+g2g3: 271220
+g2g4: 892781
+Searched 11,030,083 nodes (59 ms). TT: 154821 hits.
 ```
 
 </details>
@@ -870,13 +918,21 @@ Searched 706,019,907 nodes (669 ms). TT: 4070658 hits.
 ```cs
 perft 7
 Running PERFT @ depth 7:
-b5c4: 3227198627
-c5c4: 3409678915
-d7d5: 4928152261
-f6d5: 5092158684
-f8f7: 4558880777
-g8h8: 5992614991
-Searched 27,208,684,255 nodes (11715 ms). TT: 115996518 hits.
+a5a4: 14139786
+a5a6: 16022983
+b4a4: 11996400
+b4b1: 19481757
+b4b2: 12755330
+b4b3: 15482610
+b4c4: 17400108
+b4d4: 15996777
+b4e4: 14187097
+b4f4: 3069955
+e2e3: 11427551
+e2e4: 8853383
+g2g3: 4190119
+g2g4: 13629805
+Searched 178,633,661 nodes (366 ms). TT: 1521496 hits.
 ```
 
 </details>
@@ -887,11 +943,96 @@ Searched 27,208,684,255 nodes (11715 ms). TT: 115996518 hits.
 ```cs
 perft 8
 Running PERFT @ depth 8:
-b5c4: 140573521576
-c5c4: 145716046761
-d7d5: 216870912204
-f6d5: 222476567739
-f8f7: 206512269784
-g8h8: 276988927342
-Searched 1,209,138,245,406 nodes (183418 ms). TT: 459353504 hits.
+a5a4: 239427816
+a5a6: 270960314
+b4a4: 203399342
+b4b1: 334490114
+b4b2: 220200673
+b4b3: 255227951
+b4c4: 289779152
+b4d4: 266036026
+b4e4: 232884804
+b4f4: 50536497
+e2e3: 193737630
+e2e4: 147565227
+g2g3: 76036362
+g2g4: 229512485
+Searched 3,009,794,393 nodes (1213 ms). TT: 9650389 hits.
 ```
+
+</details>
+
+<details>
+<summary>Depth 9</summary>
+
+```cs
+perft 9
+Running PERFT @ depth 9:
+a5a4: 4031452737
+a5a6: 4580161609
+b4a4: 3399463489
+b4b1: 5688812201
+b4b2: 3576462883
+b4b3: 4258569600
+b4c4: 4966212754
+b4d4: 4521736449
+b4e4: 3920504030
+b4f4: 885894814
+e2e3: 3087382842
+e2e4: 2321736882
+g2g3: 1220138764
+g2g4: 3628220761
+Searched 50,086,749,815 nodes (5680 ms). TT: 62969383 hits.
+```
+
+</details>
+
+<details>
+<summary>Depth 10</summary>
+
+```cs
+perft 10
+Running PERFT @ depth 10:
+a5a4: 69500254715
+a5a6: 78703269883
+b4a4: 58844057449
+b4b1: 99664021346
+b4b2: 62742842587
+b4b3: 72444943767
+b4c4: 84426671210
+b4d4: 76806392133
+b4e4: 65752177844
+b4f4: 14697335274
+e2e3: 53139628960
+e2e4: 39545420719
+g2g3: 22000709906
+g2g4: 62054876516
+Searched 860,322,602,309 nodes (25428 ms). TT: 293280980 hits.
+```
+
+</details>
+
+<details>
+<summary>Depth 11</summary>
+
+```cs
+perft 11
+Running PERFT @ depth 11:
+a5a4: 1201827680136
+a5a6: 1355148667403
+b4a4: 1008655489960
+b4b1: 1716821663449
+b4b2: 1049413031138
+b4b3: 1228179918223
+b4c4: 1463151281937
+b4d4: 1324944943434
+b4e4: 1126470725027
+b4f4: 258287648492
+e2e3: 872169979347
+e2e4: 646956902699
+g2g3: 362361958827
+g2g4: 1007073430536
+Searched 14,621,463,320,608 nodes (141512 ms). TT: 1256293197 hits.
+```
+
+</details>
