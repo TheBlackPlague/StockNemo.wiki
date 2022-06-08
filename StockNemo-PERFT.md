@@ -1036,3 +1036,142 @@ Searched 14,621,463,320,608 nodes (141512 ms). TT: 1256293197 hits.
 ```
 
 </details>
+
+### Position 4
+FEN: `r2q1rk1/pP1p2pp/Q4n2/bbp1p3/Np6/1B3NBn/pPPP1PPP/R3K2R b KQ -`
+
+<details>
+<summary>Depth 1</summary>
+
+```cs
+perft 1
+Running PERFT @ depth 1:
+b5c4: 1
+c5c4: 1
+d7d5: 1
+f6d5: 1
+f8f7: 1
+g8h8: 1
+Searched 6 nodes (0 ms). TT: 0 hits.
+```
+
+</details>
+
+<details>
+<summary>Depth 2</summary>
+
+```cs
+perft 2
+Running PERFT @ depth 2:
+b5c4: 42
+c5c4: 43
+d7d5: 43
+f6d5: 45
+f8f7: 45
+g8h8: 46
+Searched 264 nodes (0 ms). TT: 0 hits.
+```
+
+</details>
+
+<details>
+<summary>Depth 3</summary>
+
+```cs
+perft 3
+Running PERFT @ depth 3:
+b5c4: 1352
+c5c4: 1409
+d7d5: 1643
+f6d5: 1687
+f8f7: 1623
+g8h8: 1753
+Searched 9,467 nodes (0 ms). TT: 0 hits.
+```
+
+</details>
+
+<details>
+<summary>Depth 4</summary>
+
+```cs
+perft 4
+Running PERFT @ depth 4:
+b5c4: 58167
+c5c4: 60769
+d7d5: 72051
+f6d5: 75736
+f8f7: 73972
+g8h8: 81638
+Searched 422,333 nodes (14 ms). TT: 416 hits.
+```
+
+</details>
+
+<details>
+<summary>Depth 5</summary>
+
+```cs
+perft 5
+Running PERFT @ depth 5:
+b5c4: 2027632
+c5c4: 2145218
+d7d5: 2816009
+f6d5: 2928923
+f8f7: 2703427
+g8h8: 3212083
+Searched 15,833,292 nodes (83 ms). TT: 149305 hits.
+```
+
+</details>
+
+<details>
+<summary>Depth 6</summary>
+
+```cs
+perft 6
+Running PERFT @ depth 6:
+b5c4: 87982929
+c5c4: 92059728
+d7d5: 123996994
+f6d5: 129574468
+f8f7: 123075411
+g8h8: 149330377
+Searched 706,019,907 nodes (669 ms). TT: 4070658 hits.
+```
+
+</details>
+
+<details>
+<summary>Depth 7</summary>
+
+```cs
+perft 7
+Running PERFT @ depth 7:
+b5c4: 3227198627
+c5c4: 3409678915
+d7d5: 4928152261
+f6d5: 5092158684
+f8f7: 4558880777
+g8h8: 5992614991
+Searched 27,208,684,255 nodes (11715 ms). TT: 115996518 hits.
+```
+
+</details>
+
+<details>
+<summary>Depth 8</summary>
+
+```cs
+perft 8
+Running PERFT @ depth 8:
+b5c4: 140573521576
+c5c4: 145716046761
+d7d5: 216870912204
+f6d5: 222476567739
+f8f7: 206512269784
+g8h8: 276988927342
+Searched 1,209,138,245,406 nodes (183418 ms). TT: 459353504 hits.
+```
+
+</details>
