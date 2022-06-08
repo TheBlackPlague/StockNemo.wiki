@@ -3,6 +3,19 @@ StockNemo, having one of the fastest engine PERFT that utilizes both multithread
 For readability and ease of use purposes, the divide output from StockNemo has been edited and formatted in alphabetical order. The data, including the values and time, as well as the transposition table hits, are all accurate and kept as-is.
 
 ### Start Position
+
+| Depth |             Nodes |
+|:-----:|------------------:|
+|   1   |                20 |
+|   2   |               400 |
+|   3   |             8,902 |
+|   4   |           197,281 |
+|   5   |         4,865,609 |
+|   6   |       119,060,324 |
+|   7   |     3,195,901,860 |
+|   8   |    84,998,978,956 |
+|   9   | 2,439,530,234,167 |
+
 FEN: `rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq -`
 
 <details>
@@ -285,6 +298,18 @@ Searched 2,439,530,234,167 nodes (238777 ms). TT: 615532811 hits.
 </details>
 
 ### Position 2 (Kiwipete)
+
+| Depth |              Nodes |
+|:-----:|-------------------:|
+|   1   |                 48 |
+|   2   |              2,039 |
+|   3   |             97,862 |
+|   4   |          4,085,603 |
+|   5   |        193,690,690 |
+|   6   |      8,031,647,685 |
+|   7   |    374,190,009,323 |
+|   8   | 15,493,942,570,579 |
+
 FEN: `r3k2r/p1ppqpb1/bn2pnp1/3PN3/1p2P3/2N2Q1p/PPPBBPPP/R3K2R w KQkq -`
 
 <details>
@@ -760,6 +785,21 @@ Searched 15,493,942,570,579 nodes (1570089 ms). TT: 836105107 hits.
 </details>
 
 ### Position 3 (En-Passant Pin)
+
+| Depth |              Nodes |
+|:-----:|-------------------:|
+|   1   |                 14 |
+|   2   |                191 |
+|   3   |              2,812 |
+|   4   |             43,238 |
+|   5   |            674,624 |
+|   6   |         11,030,083 |
+|   7   |        178,633,661 |
+|   8   |      3,009,794,393 |
+|   9   |     50,086,749,815 |
+|   10  |    860,322,602,309 |
+|   11  | 14,621,463,320,608 |
+
 FEN: `8/2p5/3p4/KP5r/1R3p1k/8/4P1P1/8 w - -`
 
 <details>
@@ -1038,6 +1078,18 @@ Searched 14,621,463,320,608 nodes (141512 ms). TT: 1256293197 hits.
 </details>
 
 ### Position 4
+
+| Depth |             Nodes |
+|:-----:|------------------:|
+|   1   |                 6 |
+|   2   |               264 |
+|   3   |             9,467 |
+|   4   |           422,333 |
+|   5   |        15,833,292 |
+|   6   |       706,019,907 |
+|   7   |    27,208,684,255 |
+|   8   | 1,209,138,245,406 |
+
 FEN: `r2q1rk1/pP1p2pp/Q4n2/bbp1p3/Np6/1B3NBn/pPPP1PPP/R3K2R b KQ -`
 
 <details>
@@ -1177,6 +1229,18 @@ Searched 1,209,138,245,406 nodes (183418 ms). TT: 459353504 hits.
 </details>
 
 ### Position 5
+
+| Depth |             Nodes |
+|:-----:|------------------:|
+|   1   |                44 |
+|   2   |             1,486 |
+|   3   |            62,379 |
+|   4   |         2,103,487 |
+|   5   |        89,941,194 |
+|   6   |     3,048,196,529 |
+|   7   |   131,724,006,015 |
+|   8   | 4,509,344,959,758 |
+
 FEN: `rnbq1k1r/pp1Pbppp/2p5/8/2B5/8/PPP1NnPP/RNBQK2R w KQ -`
 
 <details>
@@ -1596,6 +1660,18 @@ Searched 4,509,344,959,758 nodes (502528 ms). TT: 857834640 hits.
 </details>
 
 ### Position 6 (Steven Edwards)
+
+| Depth |              Nodes |
+|:-----:|-------------------:|
+|   1   |                 46 |
+|   2   |              2,079 |
+|   3   |             89,890 |
+|   4   |          3,894,594 |
+|   5   |        164,075,551 |
+|   6   |      6,923,051,137 |
+|   7   |    287,188,994,746 |
+|   8   | 11,923,589,843,526 |
+
 FEN: `r4rk1/1pp1qppp/p1np1n2/2b1p1B1/2B1P1b1/P1NP1N2/1PP1QPPP/R4RK1 w - -`
 
 <details>
